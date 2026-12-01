@@ -1,6 +1,8 @@
 {
-  "name": "Lantern Bridge — Humanitarian Support for Displaced Children",
+  "name": "Lantern Bridge - Humanitarian Support for Displaced Children",
   "description": "Lantern Bridge (Most Světla / גשר האור) is a strictly humanitarian NGO supporting displaced and vulnerable children and families across the Czech Republic and Israel.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
